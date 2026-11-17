@@ -1,0 +1,4 @@
+{
+  "watch": { "maxClaimsPerIssue": 2, "quietMin": 10, "usagePct": 85, "failWindowMin": 15, "failRate": 0.5, "failMinEvents": 4, "repeatAfterMin": 30 },
+  "mergeTest": "npm test"
+}

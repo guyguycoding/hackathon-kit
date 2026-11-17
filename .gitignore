@@ -1,0 +1,5 @@
+gh-test/
+swarm-test/
+.hk/
+node_modules/
+*.sock*
